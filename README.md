@@ -10,11 +10,23 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=46&section=header&text=About%20Me&fontSize=20&fontColor=FFFFFF&fontAlignY=50" alt="About Me" width="100%" />
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:7C3AED,100:0A192F&height=3&section=header" alt="" width="100%" />
+
 I'm a developer pursuing a **B.Tech in Artificial Intelligence and Machine Learning**, interested in building intelligent applications and scalable software solutions.
 
 I enjoy turning ideas into practical products using modern web technologies and AI-powered systems, and I keep sharpening my programming, problem-solving, system design and software engineering skills.
 
-**Focus areas:** Full Stack Web Development · Generative AI & LLM Applications · RAG · SaaS · System Design · DevOps · Open Source
+**Focus areas**
+
+<img src="https://img.shields.io/badge/Full%20Stack%20Web%20Development-4C1D95?style=for-the-badge&labelColor=0A192F" alt="Full Stack Web Development" />
+<img src="https://img.shields.io/badge/Generative%20AI%20and%20LLM%20Applications-3B1D7A?style=for-the-badge&labelColor=0A192F" alt="Generative AI and LLM Applications" />
+<img src="https://img.shields.io/badge/RAG-4C1D95?style=for-the-badge&labelColor=0A192F" alt="RAG" />
+<img src="https://img.shields.io/badge/SaaS-3B1D7A?style=for-the-badge&labelColor=0A192F" alt="SaaS" />
+<img src="https://img.shields.io/badge/System%20Design-4C1D95?style=for-the-badge&labelColor=0A192F" alt="System Design" />
+<img src="https://img.shields.io/badge/DevOps-3B1D7A?style=for-the-badge&labelColor=0A192F" alt="DevOps" />
+<img src="https://img.shields.io/badge/Open%20Source-4C1D95?style=for-the-badge&labelColor=0A192F" alt="Open Source" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:7C3AED,100:0A192F&height=3&section=header" alt="" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=46&section=header&text=Professional%20Snapshot&fontSize=20&fontColor=FFFFFF&fontAlignY=50" alt="Professional Snapshot" width="100%" />
 
