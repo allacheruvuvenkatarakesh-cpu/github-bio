@@ -20,6 +20,21 @@ I enjoy turning ideas into practical products using modern web technologies and 
 
 ---
 
+## Professional Snapshot
+
+| | |
+|---|---|
+| **Role** | Full Stack Developer |
+| **Aspiring** | AI/ML Engineer |
+| **Education** | B.Tech, Artificial Intelligence and Machine Learning |
+| **Experience** | Internships at Corizo (2025) and Trivexa Technology Private Limited (2026) |
+| **Core stack** | React, Next.js, Node.js, Express.js, FastAPI, MongoDB, PostgreSQL |
+| **AI focus** | Generative AI, LLM applications, RAG, OpenAI API |
+| **Practices & tools** | Git, GitHub, Docker, Linux, Postman |
+| **Contact** | [allacheruvuvenkatarakesh@gmail.com](mailto:allacheruvuvenkatarakesh@gmail.com) |
+
+---
+
 ## Technical Skills
 
 **Programming**
