@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:7C3AED&height=170&section=header&text=Venkata%20Rakesh%20Allacheruvu&fontColor=FFFFFF&fontSize=34&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20ML%20Engineer-in-the-making&descAlignY=60&descSize=16" alt="Header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:7C3AED&height=170&section=header&text=Venkata%20Rakesh%20Allacheruvu&fontColor=FFFFFF&fontSize=34&fontAlignY=38&desc=Full%20Stack%20Developer%20and%20AI%20ML%20Enthusiast&descAlignY=60&descSize=16" alt="Header" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Building+full+stack+products+end+to+end;Exploring+Generative+AI+%26+RAG;Learning+system+design+%26+DevOps" alt="Typing SVG" />
 
@@ -8,9 +8,7 @@
 
 </div>
 
----
-
-## About Me
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=46&section=header&text=About%20Me&fontSize=20&fontColor=FFFFFF&fontAlignY=50" alt="About Me" width="100%" />
 
 I'm a developer pursuing a **B.Tech in Artificial Intelligence and Machine Learning**, interested in building intelligent applications and scalable software solutions.
 
@@ -18,9 +16,7 @@ I enjoy turning ideas into practical products using modern web technologies and 
 
 **Focus areas:** Full Stack Web Development · Generative AI & LLM Applications · RAG · SaaS · System Design · DevOps · Open Source
 
----
-
-## Professional Snapshot
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=46&section=header&text=Professional%20Snapshot&fontSize=20&fontColor=FFFFFF&fontAlignY=50" alt="Professional Snapshot" width="100%" />
 
 | | |
 |---|---|
@@ -33,9 +29,7 @@ I enjoy turning ideas into practical products using modern web technologies and 
 | **Practices & tools** | Git, GitHub, Docker, Linux, Postman |
 | **Contact** | [allacheruvuvenkatarakesh@gmail.com](mailto:allacheruvuvenkatarakesh@gmail.com) |
 
----
-
-## Technical Skills
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=46&section=header&text=Technical%20Skills&fontSize=20&fontColor=FFFFFF&fontAlignY=50" alt="Technical Skills" width="100%" />
 
 **Programming**
 
@@ -75,9 +69,7 @@ I enjoy turning ideas into practical products using modern web technologies and 
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux&theme=dark" alt="Tools" />
 
----
-
-## Featured Projects
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=46&section=header&text=Featured%20Projects&fontSize=20&fontColor=FFFFFF&fontAlignY=50" alt="Featured Projects" width="100%" />
 
 ### DevBrain AI
 *Unified technical knowledge hub for development teams.*
@@ -139,9 +131,7 @@ I enjoy turning ideas into practical products using modern web technologies and 
 - [**No_receipt.No_review**](https://github.com/allacheruvuvenkatarakesh-cpu/No_receipt.No_review): customer reviews and feedback platform aimed at reducing fake reviews. [Live](https://hackerhousegoa-receipts.vercel.app/)
 - [**mini-scanner**](https://github.com/allacheruvuvenkatarakesh-cpu/mini-scanner): lightweight tool that checks websites for basic privacy and compliance indicators and produces a PDF report.
 
----
-
-## GitHub Analytics
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=46&section=header&text=GitHub%20Analytics&fontSize=20&fontColor=FFFFFF&fontAlignY=50" alt="GitHub Analytics" width="100%" />
 
 <div align="center">
 
@@ -158,9 +148,7 @@ I enjoy turning ideas into practical products using modern web technologies and 
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=allacheruvuvenkatarakesh-cpu&bg_color=0A192F&color=FFFFFF&line=7C3AED&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true" alt="Contribution Graph" width="100%" />
 
----
-
-## LeetCode
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=46&section=header&text=LeetCode&fontSize=20&fontColor=FFFFFF&fontAlignY=50" alt="LeetCode" width="100%" />
 
 <div align="center">
 
@@ -168,9 +156,7 @@ I enjoy turning ideas into practical products using modern web technologies and 
 
 </div>
 
----
-
-## Experience & Achievements
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=46&section=header&text=Experience%20and%20Achievements&fontSize=20&fontColor=FFFFFF&fontAlignY=50" alt="Experience and Achievements" width="100%" />
 
 - **Corizo**: internship (2025)
 - **Trivexa Technology Private Limited**: internship (2026)
@@ -178,23 +164,17 @@ I enjoy turning ideas into practical products using modern web technologies and 
 - **Campus Ambassador**: certification
 - **LeetCode**: regular coding practice
 
----
-
-## Education
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=46&section=header&text=Education&fontSize=20&fontColor=FFFFFF&fontAlignY=50" alt="Education" width="100%" />
 
 - **Bachelor of Technology (B.Tech), Artificial Intelligence and Machine Learning**
 
----
-
-## Connect With Me
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=46&section=header&text=Connect%20With%20Me&fontSize=20&fontColor=FFFFFF&fontAlignY=50" alt="Connect With Me" width="100%" />
 
 <p>
   <a href="https://github.com/allacheruvuvenkatarakesh-cpu"><img src="https://img.shields.io/badge/GitHub-0A192F?style=for-the-badge&logo=github&logoColor=A78BFA" alt="GitHub" /></a>
   <a href="https://leetcode.com/u/v_rakesh_26/"><img src="https://img.shields.io/badge/LeetCode-0A192F?style=for-the-badge&logo=leetcode&logoColor=A78BFA" alt="LeetCode" /></a>
   <a href="mailto:allacheruvuvenkatarakesh@gmail.com"><img src="https://img.shields.io/badge/Email-0A192F?style=for-the-badge&logo=gmail&logoColor=A78BFA" alt="Email" /></a>
 </p>
-
----
 
 <div align="center">
 
