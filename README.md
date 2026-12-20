@@ -1,0 +1,190 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:7C3AED&height=170&section=header&text=Venkata%20Rakesh%20Allacheruvu&fontColor=FFFFFF&fontSize=34&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20ML%20Engineer-in-the-making&descAlignY=60&descSize=16" alt="Header" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Building+full+stack+products+end+to+end;Exploring+Generative+AI+%26+RAG;Learning+system+design+%26+DevOps" alt="Typing SVG" />
+
+![Profile Views](https://komarev.com/ghpvc/?username=allacheruvuvenkatarakesh-cpu&label=Profile+Views&color=7C3AED&style=flat-square)
+
+</div>
+
+---
+
+## About Me
+
+I'm a developer pursuing a **B.Tech in Artificial Intelligence and Machine Learning**, interested in building intelligent applications and scalable software solutions.
+
+I enjoy turning ideas into practical products using modern web technologies and AI-powered systems, and I keep sharpening my programming, problem-solving, system design and software engineering skills.
+
+**Focus areas:** Full Stack Web Development · Generative AI & LLM Applications · RAG · SaaS · System Design · DevOps · Open Source
+
+---
+
+## Technical Skills
+
+**Programming**
+
+![Python](https://img.shields.io/badge/Python-0A192F?style=for-the-badge&logo=python&logoColor=A78BFA)
+![Java](https://img.shields.io/badge/Java-0A192F?style=for-the-badge&logo=openjdk&logoColor=A78BFA)
+![JavaScript](https://img.shields.io/badge/JavaScript-0A192F?style=for-the-badge&logo=javascript&logoColor=A78BFA)
+![SQL](https://img.shields.io/badge/SQL-0A192F?style=for-the-badge&logo=postgresql&logoColor=A78BFA)
+
+**Frontend**
+
+![HTML5](https://img.shields.io/badge/HTML5-0A192F?style=for-the-badge&logo=html5&logoColor=A78BFA)
+![CSS3](https://img.shields.io/badge/CSS3-0A192F?style=for-the-badge&logo=css3&logoColor=A78BFA)
+![React](https://img.shields.io/badge/React.js-0A192F?style=for-the-badge&logo=react&logoColor=A78BFA)
+![Next.js](https://img.shields.io/badge/Next.js-0A192F?style=for-the-badge&logo=nextdotjs&logoColor=A78BFA)
+
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-0A192F?style=for-the-badge&logo=nodedotjs&logoColor=A78BFA)
+![Express](https://img.shields.io/badge/Express.js-0A192F?style=for-the-badge&logo=express&logoColor=A78BFA)
+![FastAPI](https://img.shields.io/badge/FastAPI-0A192F?style=for-the-badge&logo=fastapi&logoColor=A78BFA)
+
+**Database**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-0A192F?style=for-the-badge&logo=mongodb&logoColor=A78BFA)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0A192F?style=for-the-badge&logo=postgresql&logoColor=A78BFA)
+![Firebase](https://img.shields.io/badge/Firebase-0A192F?style=for-the-badge&logo=firebase&logoColor=A78BFA)
+
+**AI & ML**
+
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-0A192F?style=for-the-badge&logoColor=A78BFA)
+![Generative AI](https://img.shields.io/badge/Generative_AI-0A192F?style=for-the-badge&logoColor=A78BFA)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-0A192F?style=for-the-badge&logo=openai&logoColor=A78BFA)
+![RAG](https://img.shields.io/badge/RAG-0A192F?style=for-the-badge&logoColor=A78BFA)
+![LLM Apps](https://img.shields.io/badge/LLM_Applications-0A192F?style=for-the-badge&logoColor=A78BFA)
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux&theme=dark" alt="Tools" />
+
+---
+
+## Featured Projects
+
+### DevBrain AI
+*Unified technical knowledge hub for development teams.*
+
+| | |
+|---|---|
+| **Overview** | An AI-powered knowledge assistant that uses RAG to search across technical documentation, repositories, issues and development discussions. |
+| **Problem solved** | Team knowledge is scattered across code, docs, issues and chats, which makes answers slow to find. |
+| **Key features** | Retrieval-augmented search across multiple knowledge sources. |
+| **Stack** | Python · React · RAG · MongoDB · AI |
+
+### CampusConnect AI
+*Smart campus communication platform.*
+
+| | |
+|---|---|
+| **Overview** | A digital campus communication system covering announcements, web and mobile platforms, and integration with existing LED scrolling displays. |
+| **Problem solved** | Campus announcements are hard to manage and distribute consistently across screens and devices. |
+| **Key features** | Digital announcement management · LED display integration · Web and Android communication support. |
+| **Stack** | React · Node.js · MongoDB · Hardware Integration |
+
+[Repository](https://github.com/allacheruvuvenkatarakesh-cpu/Connect-CAMPUS)
+
+### FixMate
+*Smart service booking and provider management platform.*
+
+| | |
+|---|---|
+| **Overview** | A full-stack platform that connects customers with service providers. |
+| **Problem solved** | Finding and booking reliable local service providers, and managing bookings from the provider side. |
+| **Key features** | Service booking · Provider management · Customer and provider interaction. |
+| **Stack** | React · Node.js · Express.js · MongoDB |
+
+### Smart Retail Intelligence Platform
+*AI-powered product authenticity verification and inventory intelligence.*
+
+| | |
+|---|---|
+| **Overview** | A retail platform focused on verifying product authenticity and monitoring inventory with AI support. |
+| **Problem solved** | Counterfeit products and poor stock visibility in retail. |
+| **Key features** | Product authenticity verification · Smart inventory monitoring · AI-powered retail intelligence. |
+| **Stack** | Python · React · FastAPI · MongoDB |
+
+[Repository](https://github.com/allacheruvuvenkatarakesh-cpu/trust)
+
+### Intelligent Traffic Prediction & Route Optimization
+*Machine learning-based traffic prediction and route optimization.*
+
+| | |
+|---|---|
+| **Overview** | A system that predicts traffic conditions with machine learning and suggests optimized routes. |
+| **Problem solved** | Congestion makes the fastest route hard to choose. |
+| **Key features** | Traffic prediction · Intelligent route optimization. |
+| **Stack** | Python · React · FastAPI · MongoDB |
+
+### More from my repositories
+
+- [**frontend**](https://github.com/allacheruvuvenkatarakesh-cpu/frontend): video fact-checking tool that transcribes speech and checks claims against evidence. [Live](https://livetruth-web.onrender.com/)
+- [**No_receipt.No_review**](https://github.com/allacheruvuvenkatarakesh-cpu/No_receipt.No_review): customer reviews and feedback platform aimed at reducing fake reviews. [Live](https://hackerhousegoa-receipts.vercel.app/)
+- [**mini-scanner**](https://github.com/allacheruvuvenkatarakesh-cpu/mini-scanner): lightweight tool that checks websites for basic privacy and compliance indicators and produces a PDF report.
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=allacheruvuvenkatarakesh-cpu&show_icons=true&hide_border=true&bg_color=0A192F&title_color=A78BFA&icon_color=7C3AED&text_color=FFFFFF" alt="GitHub Stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allacheruvuvenkatarakesh-cpu&layout=compact&hide_border=true&bg_color=0A192F&title_color=A78BFA&text_color=FFFFFF" alt="Top Languages" />
+
+<img src="https://streak-stats.demolab.com?user=allacheruvuvenkatarakesh-cpu&hide_border=true&background=0A192F&ring=7C3AED&fire=A78BFA&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="GitHub Streak" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=allacheruvuvenkatarakesh-cpu&theme=tokyonight" alt="Profile Summary" />
+
+</div>
+
+**Contribution activity**
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=allacheruvuvenkatarakesh-cpu&bg_color=0A192F&color=FFFFFF&line=7C3AED&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true" alt="Contribution Graph" width="100%" />
+
+---
+
+## LeetCode
+
+<div align="center">
+
+<img src="https://leetcard.jacoblin.cool/v_rakesh_26?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" width="90%" />
+
+</div>
+
+---
+
+## Experience & Achievements
+
+- **Corizo**: internship (2025)
+- **Trivexa Technology Private Limited**: internship (2026)
+- **Hackathons and software development competitions**: participant
+- **Campus Ambassador**: certification
+- **LeetCode**: regular coding practice
+
+---
+
+## Education
+
+- **Bachelor of Technology (B.Tech), Artificial Intelligence and Machine Learning**
+
+---
+
+## Connect With Me
+
+<p>
+  <a href="https://github.com/allacheruvuvenkatarakesh-cpu"><img src="https://img.shields.io/badge/GitHub-0A192F?style=for-the-badge&logo=github&logoColor=A78BFA" alt="GitHub" /></a>
+  <a href="https://leetcode.com/u/v_rakesh_26/"><img src="https://img.shields.io/badge/LeetCode-0A192F?style=for-the-badge&logo=leetcode&logoColor=A78BFA" alt="LeetCode" /></a>
+  <a href="mailto:allacheruvuvenkatarakesh@gmail.com"><img src="https://img.shields.io/badge/Email-0A192F?style=for-the-badge&logo=gmail&logoColor=A78BFA" alt="Email" /></a>
+</p>
+
+---
+
+<div align="center">
+
+*Turning ideas into dependable products, one commit at a time.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:0A192F&height=90&section=footer" alt="Footer" width="100%" />
+
+</div>
