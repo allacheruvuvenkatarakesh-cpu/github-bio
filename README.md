@@ -71,8 +71,7 @@ I enjoy turning ideas into practical products using modern web technologies and 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=46&section=header&text=Featured%20Projects&fontSize=20&fontColor=FFFFFF&fontAlignY=50" alt="Featured Projects" width="100%" />
 
-### DevBrain AI
-*Unified technical knowledge hub for development teams.*
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=84&section=header&text=DevBrain%20AI&fontSize=24&fontColor=FFFFFF&fontAlignY=36&desc=Unified%20technical%20knowledge%20hub%20for%20development%20teams&descSize=14&descAlignY=66" alt="DevBrain AI: Unified technical knowledge hub for development teams" width="100%" />
 
 | | |
 |---|---|
@@ -81,8 +80,7 @@ I enjoy turning ideas into practical products using modern web technologies and 
 | **Key features** | Retrieval-augmented search across multiple knowledge sources. |
 | **Stack** | Python · React · RAG · MongoDB · AI |
 
-### CampusConnect AI
-*Smart campus communication platform.*
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=84&section=header&text=CampusConnect%20AI&fontSize=24&fontColor=FFFFFF&fontAlignY=36&desc=Smart%20campus%20communication%20platform&descSize=14&descAlignY=66" alt="CampusConnect AI: Smart campus communication platform" width="100%" />
 
 | | |
 |---|---|
@@ -93,8 +91,7 @@ I enjoy turning ideas into practical products using modern web technologies and 
 
 [Repository](https://github.com/allacheruvuvenkatarakesh-cpu/Connect-CAMPUS)
 
-### FixMate
-*Smart service booking and provider management platform.*
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=84&section=header&text=FixMate&fontSize=24&fontColor=FFFFFF&fontAlignY=36&desc=Smart%20service%20booking%20and%20provider%20management%20platform&descSize=14&descAlignY=66" alt="FixMate: Smart service booking and provider management platform" width="100%" />
 
 | | |
 |---|---|
@@ -103,8 +100,7 @@ I enjoy turning ideas into practical products using modern web technologies and 
 | **Key features** | Service booking · Provider management · Customer and provider interaction. |
 | **Stack** | React · Node.js · Express.js · MongoDB |
 
-### Smart Retail Intelligence Platform
-*AI-powered product authenticity verification and inventory intelligence.*
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=84&section=header&text=Smart%20Retail%20Intelligence%20Platform&fontSize=24&fontColor=FFFFFF&fontAlignY=36&desc=AI-powered%20product%20authenticity%20verification%20and%20inventory%20intelligence&descSize=14&descAlignY=66" alt="Smart Retail Intelligence Platform: AI-powered product authenticity verification and inventory intelligence" width="100%" />
 
 | | |
 |---|---|
@@ -115,8 +111,7 @@ I enjoy turning ideas into practical products using modern web technologies and 
 
 [Repository](https://github.com/allacheruvuvenkatarakesh-cpu/trust)
 
-### Intelligent Traffic Prediction & Route Optimization
-*Machine learning-based traffic prediction and route optimization.*
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=84&section=header&text=Intelligent%20Traffic%20Prediction%20and%20Route%20Optimization&fontSize=24&fontColor=FFFFFF&fontAlignY=36&desc=Machine%20learning-based%20traffic%20prediction%20and%20route%20optimization&descSize=14&descAlignY=66" alt="Intelligent Traffic Prediction and Route Optimization: Machine learning-based traffic prediction and route optimization" width="100%" />
 
 | | |
 |---|---|
