@@ -1,10 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0F,60:3A2E0F,100:8A6D1D&height=170&section=header&text=Venkata%20Rakesh%20Allacheruvu&fontColor=FFFFFF&fontSize=34&fontAlignY=38&desc=Full%20Stack%20Developer%20and%20AI%20ML%20Enthusiast&descAlignY=60&descSize=16" alt="Header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0F,60:3A2E0F,100:8A6D1D&height=170&section=header&text=Hi%2C%20I%20am%20Venkata%20Rakesh&fontColor=FFFFFF&fontSize=34&fontAlignY=38&desc=A%20Full%20Stack%20Developer%20in%20the%20making&descAlignY=60&descSize=16" alt="Header" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=E5C158&center=true&vCenter=true&width=720&lines=Building+full+stack+products+end+to+end;Exploring+Generative+AI+%26+RAG;Learning+system+design+%26+DevOps" alt="Typing SVG" />
 
 ![Profile Views](https://komarev.com/ghpvc/?username=allacheruvuvenkatarakesh-cpu&label=Profile+Views&color=D4AF37&style=flat-square)
+![Followers](https://img.shields.io/github/followers/allacheruvuvenkatarakesh-cpu?label=Followers&style=flat-square&color=D4AF37&labelColor=0B0B0F)
 
 </div>
 
